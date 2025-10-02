@@ -8,7 +8,7 @@
  -
 
  # James Jason Pabuna
- -
+ -jamespabuna999@gmail.com
 
  # Abegail Antillon
  -abegailantillon6@gmail.com
